@@ -5,6 +5,6 @@ Hier ist der Beispielcode aus Gist:
 
 Falls du den Code direkt hier sehen willst:
 
-#Bild aus Gist
+Bild aus Gist
 
 [Octocat Variante](https://octodex.github.com/privateinvestocat/)
