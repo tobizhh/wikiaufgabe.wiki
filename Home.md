@@ -5,15 +5,6 @@ Hier ist der Beispielcode aus Gist:
 
 Falls du den Code direkt hier sehen willst:
 
-```html
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="utf-8">
-    <title>Beispiel Gist Test</title>
-</head>
-<body>
-    <h1>Beispiel Gist Test</h1>
-    <p>Man kann ganz einfach in eine Website eingebunden werden.</p>
-</body>
-</html>
+#Bild aus Gist
+
+[Octocat Variante](https://octodex.github.com/privateinvestocat/)
