@@ -7,4 +7,4 @@ Falls du den Code direkt hier sehen willst:
 
 Bild aus Gist
 
-[Octocat Variante](https://octodex.github.com/privateinvestocat/)
+![Octocat Variante](https://octodex.github.com/privateinvestocat/)
