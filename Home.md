@@ -3,8 +3,15 @@
 Hier ist der Beispielcode aus Gist:  
 [Mein Gist mit Code](https://gist.github.com/tobizhh/fb1bab67a9c2506468f8a38c3088ebe7)
 
-Falls du den Code direkt hier sehen willst:
+´´´html
 
-Bild aus Gist
-
-![Octocat Variante](https://octodex.github.com/privateinvestocat/)
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+</head>
+<body>
+    <h1>Beispielbild</h1>
+    <img src=https://octodex.github.com/images/privateinvestocat.jpg>
+</body>
+</html>
